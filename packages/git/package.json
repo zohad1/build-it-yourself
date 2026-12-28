@@ -1,0 +1,17 @@
+{
+  "name": "@build-it/git",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./build": "./src/build.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@build-it/bench": "*",
+    "esbuild": "^0.28.2"
+  }
+}
