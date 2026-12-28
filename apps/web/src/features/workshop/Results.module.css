@@ -1,0 +1,108 @@
+.results {
+  display: grid;
+  gap: 4px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.results > li > button {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  width: 100%;
+  min-height: 40px;
+  padding: 6px 12px;
+  text-align: left;
+  background: #fff;
+  border: 0;
+  border-radius: 6px;
+}
+
+.results > li > button:hover {
+  background: #f6f8f9;
+}
+
+.results > li > button > span:first-child {
+  width: 1em;
+  font-weight: 800;
+}
+
+.results [data-state="good"] > button > span:first-child {
+  color: var(--good);
+}
+
+.results [data-state="bad"] > button > span:first-child {
+  color: var(--bad);
+}
+
+.word {
+  margin-left: auto;
+  font-size: 0.9em;
+  color: var(--soft);
+}
+
+.detail {
+  display: grid;
+  gap: 14px;
+  padding: 14px 12px 20px;
+}
+
+.detail h2 {
+  font-size: 1em;
+  font-stretch: 100%;
+  font-weight: 700;
+}
+
+.detail > pre {
+  max-height: 220px;
+  padding: 10px 12px;
+  overflow: auto;
+  white-space: pre-wrap;
+  background: #fff;
+  border-radius: 6px;
+}
+
+.trouble {
+  display: grid;
+  gap: 10px;
+}
+
+.trouble p {
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.trouble p span {
+  white-space: nowrap;
+}
+
+.trouble dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 10px;
+  margin: 0;
+}
+
+.trouble dt {
+  margin-bottom: 4px;
+}
+
+.trouble dd {
+  margin: 0;
+}
+
+.trouble pre {
+  max-height: 240px;
+  padding: 10px 12px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  background: #fff;
+  border: 2px solid var(--bad);
+  border-radius: 6px;
+}
+
+.trouble div + div pre {
+  border-color: var(--good);
+}
