@@ -1,0 +1,112 @@
+:root {
+  /* A model kit: orange plastic on a cool grey table, with black print. */
+  --table: #e3e8ec;
+  --sheet: #fff;
+  --ink: #1a1c20;
+  --soft: #50565f;
+  --line: #b4bdc5;
+  --plastic: #ff5a26;
+  --groove: #c23b0c;
+  --good: #11713a;
+  --bad: #b3261e;
+
+  --code: "Commit Mono", ui-monospace, monospace;
+
+  color: var(--ink);
+  background: var(--table);
+  font:
+    17px / 1.5 "Archivo Variable",
+    system-ui,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+p,
+pre {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-stretch: 75%;
+  font-weight: 850;
+  line-height: 0.98;
+  text-wrap: balance;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+code,
+pre {
+  font-family: var(--code);
+  font-size: 0.9em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.button {
+  display: inline-block;
+  min-height: 46px;
+  padding: 9px 20px;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+  background: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+}
+
+.button:hover {
+  color: var(--ink);
+  background: var(--plastic);
+}
+
+.button[data-plain] {
+  color: var(--ink);
+  background: transparent;
+}
+
+.button[data-plain]:hover {
+  color: #fff;
+  background: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    /* biome-ignore-start lint/complexity/noImportantStyles: must beat every component style */
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    /* biome-ignore-end lint/complexity/noImportantStyles: end of override */
+  }
+}

@@ -1,0 +1,46 @@
+.start {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+  gap: 30px clamp(30px, 5vw, 80px);
+  align-items: center;
+  width: 100%;
+  max-width: 1480px;
+  padding: clamp(20px, 5vh, 56px) clamp(16px, 3vw, 48px) 20px;
+  margin: 0 auto;
+}
+
+.cover h1 {
+  font-size: clamp(64px, 8.6vw, 138px);
+  font-stretch: 62%;
+  font-weight: 900;
+  line-height: 0.84;
+  letter-spacing: -0.015em;
+}
+
+.cover > p {
+  max-width: 29em;
+  margin: 24px 0;
+  font-size: 1.22em;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.engine {
+  max-width: 480px;
+  margin-top: 34px;
+}
+
+.need {
+  grid-column: 1 / -1;
+  max-width: 72ch;
+}
+
+@media (max-width: 960px) {
+  .start {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

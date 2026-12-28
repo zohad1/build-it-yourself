@@ -6,7 +6,9 @@
   "exports": {
     ".": "./src/index.ts",
     "./runtime": "./src/runtime.ts",
-    "./node": "./src/node.ts"
+    "./node": "./src/node.ts",
+    "./show": "./src/show.ts",
+    "./tools": "./src/tools.ts"
   },
   "scripts": {
     "typecheck": "tsc --noEmit"

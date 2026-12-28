@@ -1,0 +1,209 @@
+.workshop {
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1fr);
+  gap: 18px clamp(24px, 3vw, 52px);
+  align-items: start;
+  width: 100%;
+  max-width: 1560px;
+  padding: 14px clamp(16px, 3vw, 48px) 40px;
+  margin: 0 auto;
+}
+
+/* A runner, with a tag for every part. */
+.steps {
+  display: flex;
+  grid-column: 1 / -1;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  align-items: center;
+}
+
+.steps > a {
+  padding: 8px 0;
+  font-weight: 700;
+}
+
+.steps ol {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: 760px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.steps li {
+  flex: 1;
+  min-width: 34px;
+}
+
+.steps li a {
+  display: grid;
+  place-items: center;
+  height: 36px;
+  font-weight: 800;
+  text-decoration: none;
+  background: #fff;
+  border-radius: 5px;
+}
+
+.steps li a[data-built="true"] {
+  background: var(--plastic);
+}
+
+.steps li a:hover,
+.steps li a[aria-current] {
+  box-shadow: inset 0 0 0 3px var(--ink);
+}
+
+/* The instruction sheet. */
+.sheet {
+  display: grid;
+  gap: 16px;
+  padding: clamp(18px, 2vw, 32px);
+  background: var(--sheet);
+  border-radius: 8px;
+}
+
+.sheet > svg {
+  max-width: 440px;
+}
+
+.sheet h1 {
+  font-size: clamp(38px, 3.7vw, 58px);
+}
+
+.sheet h1 span {
+  color: var(--groove);
+}
+
+.sheet p {
+  max-width: 62ch;
+}
+
+.sheet p code {
+  padding: 1px 5px;
+  overflow-wrap: anywhere;
+  background: var(--table);
+  border-radius: 4px;
+}
+
+.real {
+  margin: 0;
+}
+
+.real figcaption {
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.real pre,
+.answer {
+  padding: 12px 14px;
+  overflow: auto;
+  font-size: 0.85em;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  background: var(--table);
+  border-radius: 6px;
+}
+
+.hints {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+}
+
+.hints p {
+  padding-left: 14px;
+  border-left: 4px solid var(--plastic);
+}
+
+.answer {
+  width: 100%;
+}
+
+.bench {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: center;
+}
+
+.keys {
+  color: var(--soft);
+}
+
+.reset {
+  min-height: 40px;
+  padding: 0;
+  margin-left: auto;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background: none;
+  border: 0;
+}
+
+.tools summary {
+  width: fit-content;
+  padding: 6px 0;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tools dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 4px 24px;
+  margin: 6px 0 10px;
+}
+
+.tools dl div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 10px;
+}
+
+.tools dd {
+  margin: 0;
+  color: var(--soft);
+}
+
+.done {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  font-size: 1.15em;
+  background: var(--plastic);
+  border-radius: 8px;
+}
+
+.done > a {
+  font-size: 17px;
+}
+
+.done > a:hover {
+  background: #fff;
+}
+
+@media (max-width: 960px) {
+  .workshop {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .keys {
+    display: none;
+  }
+}
