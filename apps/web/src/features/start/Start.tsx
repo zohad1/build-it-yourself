@@ -13,7 +13,7 @@ export default function Start() {
       <div className={styles.cover}>
         <h1>Build your own Git</h1>
         <p>
-          Twelve parts, about ten lines each. You write them here, tests turn green, and at the end
+          Twelve parts, about 14 lines each. You write them here, tests turn green, and at the end
           the <strong>real Git</strong> can read what yours has made.
         </p>
         <div className={styles.actions}>
