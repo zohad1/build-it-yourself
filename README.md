@@ -2,6 +2,8 @@
 
 **Write your own Git in the browser, in twelve small parts.** Tests turn green, the parts go on the engine, and at the end the real Git can read what yours has made.
 
+**[Open build-it-yourself-teal.vercel.app](https://build-it-yourself-teal.vercel.app)**
+
 [![CI](https://github.com/zohad1/build-it-yourself/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/zohad1/build-it-yourself/actions/workflows/ci.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-ff5a26)](LICENSE)
 
